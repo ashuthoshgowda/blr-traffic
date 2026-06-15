@@ -1,0 +1,177 @@
+{
+  "fps": 30,
+  "totalF": 2825,
+  "goalF": 2533,
+  "segments": [
+    {
+      "type": "q",
+      "file": "q_intro",
+      "qtext": "Ajji! Tell me about the World Cup teams.",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 0,
+      "durF": 131
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "cold",
+      "team": "",
+      "sub": "My grandson watches football day & night. 22 men, one ball. Tsk!",
+      "startF": 131,
+      "durF": 232
+    },
+    {
+      "type": "q",
+      "file": "q_brazil",
+      "qtext": "What about Brazil?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 363,
+      "durF": 83
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "brazil",
+      "team": "BRAZIL",
+      "sub": "All samba, no sabji. Where is the goal?",
+      "startF": 446,
+      "durF": 241
+    },
+    {
+      "type": "q",
+      "file": "q_argentina",
+      "qtext": "And Argentina?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 687,
+      "durF": 49
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "argentina",
+      "team": "ARGENTINA",
+      "sub": "Messi runs; ten others stand like flower pots — like my son-in-law.",
+      "startF": 736,
+      "durF": 283
+    },
+    {
+      "type": "q",
+      "file": "q_england",
+      "qtext": "England?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 1019,
+      "durF": 38
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "england",
+      "team": "ENGLAND",
+      "sub": "Big talk, then lose on penalty and cry. Like Hegde's exam results.",
+      "startF": 1057,
+      "durF": 271
+    },
+    {
+      "type": "q",
+      "file": "q_spain",
+      "qtext": "What about Spain?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 1328,
+      "durF": 48
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "spain",
+      "team": "SPAIN",
+      "sub": "Pass, pass, pass… like colony gossip. Reaches nowhere.",
+      "startF": 1376,
+      "durF": 207
+    },
+    {
+      "type": "q",
+      "file": "q_portugal",
+      "qtext": "And Portugal?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 1583,
+      "durF": 37
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "portugal",
+      "team": "PORTUGAL",
+      "sub": "Ronaldo removes his shirt, aunties forget the score. Shameless… pause it.",
+      "startF": 1620,
+      "durF": 237
+    },
+    {
+      "type": "q",
+      "file": "q_italy",
+      "qtext": "Italy, Ajji?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 1857,
+      "durF": 35
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "italy",
+      "team": "ITALY",
+      "sub": "One touch and they fall crying. Drama company!",
+      "startF": 1892,
+      "durF": 224
+    },
+    {
+      "type": "q",
+      "file": "q_twist",
+      "qtext": "So you don't like football at all?",
+      "clip": "",
+      "team": "",
+      "sub": "",
+      "startF": 2116,
+      "durF": 77
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "twist_rant",
+      "team": "",
+      "sub": "90 minutes, zero–zero! I'd have fixed Pinky's marriage. Why does Hegde like this—",
+      "startF": 2193,
+      "durF": 331
+    },
+    {
+      "type": "a",
+      "file": "",
+      "qtext": "",
+      "clip": "twist_goal",
+      "team": "",
+      "sub": "…Aiyyo. GOAL?! Hegde, bring my chair! And the chips. Don't tell your mother.",
+      "startF": 2524,
+      "durF": 301
+    }
+  ]
+}

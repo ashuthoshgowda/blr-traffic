@@ -1,0 +1,97 @@
+{
+  "fps": 30,
+  "totalDur": 75.651,
+  "totalF": 2278,
+  "beats": [
+    {
+      "key": "cold",
+      "clip": "A",
+      "team": "",
+      "sub": "My grandson Hegde watches football day and night. 22 men, one ball. Tsk!",
+      "start": 0.0,
+      "dur": 7.39,
+      "startF": 0,
+      "durF": 222
+    },
+    {
+      "key": "brazil",
+      "clip": "B",
+      "team": "BRAZIL",
+      "sub": "All samba, no sabji. Where is the goal?",
+      "start": 7.79,
+      "dur": 8.143,
+      "startF": 234,
+      "durF": 244
+    },
+    {
+      "key": "argentina",
+      "clip": "C",
+      "team": "ARGENTINA",
+      "sub": "Messi runs; ten others stand like flower pots — like my son-in-law.",
+      "start": 16.333,
+      "dur": 9.073,
+      "startF": 490,
+      "durF": 272
+    },
+    {
+      "key": "england",
+      "clip": "D",
+      "team": "ENGLAND",
+      "sub": "Big talk, then lose on penalty and cry. Like Hegde's exam results.",
+      "start": 25.806,
+      "dur": 8.807,
+      "startF": 774,
+      "durF": 264
+    },
+    {
+      "key": "spain",
+      "clip": "B",
+      "team": "SPAIN",
+      "sub": "Pass, pass, pass… like colony gossip. Reaches nowhere.",
+      "start": 35.013,
+      "dur": 6.544,
+      "startF": 1050,
+      "durF": 196
+    },
+    {
+      "key": "portugal",
+      "clip": "E",
+      "team": "PORTUGAL",
+      "sub": "Ronaldo removes his shirt, aunties forget the score. Shameless… pause it.",
+      "start": 41.957,
+      "dur": 7.552,
+      "startF": 1259,
+      "durF": 227
+    },
+    {
+      "key": "italy",
+      "clip": "D",
+      "team": "ITALY",
+      "sub": "One touch and they fall crying. Drama company!",
+      "start": 49.909,
+      "dur": 7.126,
+      "startF": 1497,
+      "durF": 214
+    },
+    {
+      "key": "twist_rant",
+      "clip": "F1",
+      "team": "",
+      "sub": "90 minutes, score zero–zero! I'd have fixed Pinky's marriage. Why does Hegde like this—",
+      "start": 57.435,
+      "dur": 10.742,
+      "startF": 1723,
+      "durF": 322
+    },
+    {
+      "key": "twist_goal",
+      "clip": "F2",
+      "team": "",
+      "sub": "…Aiyyo. GOAL?! Hegde, bring my chair! And the chips. Don't tell your mother.",
+      "start": 69.276,
+      "dur": 9.903,
+      "startF": 2078,
+      "durF": 297
+    }
+  ]
+}

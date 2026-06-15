@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.superset/
+
+# Node / Remotion
+video/remotion/node_modules/
+video/remotion/out/
+video/remotion/.remotion/
+
+# Generated media — large & regenerable via the pipeline (see video/PIPELINE.md)
+video/remotion/public/clips/
+video/remotion/public/clips_ajji/
+video/remotion/public/clips_lake/
+video/remotion/public/keyframes/
+video/remotion/public/lip/
+video/remotion/public/lipsync_test/
+video/remotion/public/pclips/
+video/remotion/public/audio/
+video/remotion/public/ajji/
+video/clips/
+video/audio/
+video/out/
+
+# All rendered/clip video (GitHub 100MB limit; renders live locally in out/)
+*.mp4
+*.wav
+
+# Secrets — never commit
+.env
+*.key

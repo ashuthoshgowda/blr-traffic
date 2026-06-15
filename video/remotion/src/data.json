@@ -1,0 +1,117 @@
+{
+  "yearStart": 2007,
+  "yearEnd": 2025,
+  "crashesStart": 8426,
+  "crashesEnd": 4893,
+  "killedStart": 981,
+  "killedEnd": 878,
+  "crashesPctChange": -42,
+  "killedPctChange": -10,
+  "fatalityRateStart": 11.4,
+  "fatalityRateEnd": 17.2,
+  "fatalityRateSeries": [
+    {
+      "year": 2007,
+      "rate": 11.4
+    },
+    {
+      "year": 2008,
+      "rate": 11.1
+    },
+    {
+      "year": 2009,
+      "rate": 10.7
+    },
+    {
+      "year": 2010,
+      "rate": 12.6
+    },
+    {
+      "year": 2011,
+      "rate": 12.1
+    },
+    {
+      "year": 2012,
+      "rate": 13.4
+    },
+    {
+      "year": 2013,
+      "rate": 14.1
+    },
+    {
+      "year": 2014,
+      "rate": 14.2
+    },
+    {
+      "year": 2015,
+      "rate": 14.8
+    },
+    {
+      "year": 2016,
+      "rate": 10.0
+    },
+    {
+      "year": 2017,
+      "rate": 12.0
+    },
+    {
+      "year": 2018,
+      "rate": 14.3
+    },
+    {
+      "year": 2019,
+      "rate": 15.9
+    },
+    {
+      "year": 2020,
+      "rate": 19.2
+    },
+    {
+      "year": 2021,
+      "rate": 19.3
+    },
+    {
+      "year": 2022,
+      "rate": 19.7
+    },
+    {
+      "year": 2023,
+      "rate": 17.7
+    },
+    {
+      "year": 2024,
+      "rate": 18.2
+    },
+    {
+      "year": 2025,
+      "rate": 17.2
+    }
+  ],
+  "hotspots": [
+    {
+      "station": "Ashokanagar",
+      "fatalPct": 35
+    },
+    {
+      "station": "Int. Aiport",
+      "fatalPct": 29
+    },
+    {
+      "station": "Whitefield",
+      "fatalPct": 28
+    },
+    {
+      "station": "Airport",
+      "fatalPct": 28
+    },
+    {
+      "station": "Hulimavu",
+      "fatalPct": 27
+    }
+  ],
+  "enforcementAutomatedStart": 5,
+  "enforcementAutomatedEnd": 90,
+  "helmetFinesPerYear": 3000000,
+  "drunkDrivingPctChange": -42,
+  "source": "Bengaluru Traffic Police open data"
+}
